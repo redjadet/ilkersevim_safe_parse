@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7
+
+- Format `lib/src/safe_parse_utils.dart` with the Dart formatter so the package passes pub.dev formatting checks.
+- Update the README install constraint to `^0.1.7`.
+
 ## 0.1.6
 
 - Raise minimum SDK to Dart `>=3.13.0`.
